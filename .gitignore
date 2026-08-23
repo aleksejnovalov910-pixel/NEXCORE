@@ -1,0 +1,21 @@
+# Secrets
+.env
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+
+# Runtime
+storage/sessions/*
+!storage/sessions/.gitkeep
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Temporary bootstrap payload
+monitoring/_bootstrap/
